@@ -1,0 +1,36 @@
+.button {
+  border-radius: var(--radius-btn);
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.1;
+  cursor: pointer;
+  border: 0;
+  background: transparent;
+  transition: background-color 120ms ease, border-color 120ms ease,
+    color 120ms ease;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.primary {
+  background: var(--purple);
+  color: #ffffff;
+}
+
+.primary:hover {
+  background: var(--purple-hover);
+}
+
+.outline {
+  background: #ffffff;
+  color: var(--purple);
+  border: 1px solid var(--border-card);
+}
+
+.outline:hover {
+  border-color: var(--purple);
+}
