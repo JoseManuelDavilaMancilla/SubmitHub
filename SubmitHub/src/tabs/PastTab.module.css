@@ -1,0 +1,46 @@
+.wrap {
+  max-width: var(--page-max);
+  margin: 0 auto;
+  padding: 40px var(--page-pad-x) 32px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-card);
+  padding: 18px 24px;
+  display: grid;
+  grid-template-columns: 1fr auto auto auto;
+  gap: 16px;
+  align-items: center;
+}
+
+.titleWrap {
+  min-width: 0;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.meta {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
+.gradeChip {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--purple);
+  white-space: nowrap;
+}
