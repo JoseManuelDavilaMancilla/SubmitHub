@@ -69,7 +69,7 @@ function AssignmentCard({ assignment }) {
     if (expanded && isPending) setSelectedFiles([])
   }
 
-  function handleBrowseClick() {
+  function openFilePicker() {
     fileInputRef.current?.click()
   }
 
@@ -144,6 +144,7 @@ function AssignmentCard({ assignment }) {
             className={styles.dropzone}
             onDrop={handleDrop}
             onDragOver={handleDragOver}
+            onClick={openFilePicker}
           >
             <CloudUploadIcon />
             <div className={styles.dropText}>
@@ -151,7 +152,10 @@ function AssignmentCard({ assignment }) {
               <button
                 type="button"
                 className={styles.browse}
-                onClick={handleBrowseClick}
+                onClick={(e) => {
+                  e.stopPropagation()
+                  openFilePicker()
+                }}
               >
                 browse
               </button>
