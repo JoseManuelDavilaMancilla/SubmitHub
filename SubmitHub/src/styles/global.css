@@ -1,0 +1,18 @@
+html {
+  font-family: var(--font-sans);
+  color: var(--text-body);
+  background: var(--bg-page);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--text-body);
+  background: var(--bg-page);
+}
+
+#root {
+  min-height: 100svh;
+}
