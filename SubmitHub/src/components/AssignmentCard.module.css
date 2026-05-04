@@ -1,0 +1,176 @@
+.card {
+  background: #ffffff;
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+}
+
+.headRow {
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.headBorder {
+  border-bottom: 1px solid var(--border-card);
+}
+
+.left {
+  flex: 1;
+  min-width: 0;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0 0 6px;
+}
+
+.due {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--text-muted);
+  margin: 0 0 6px;
+}
+
+.description {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--text-body);
+  line-height: 1.45;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.submittedSection {
+  padding: 20px 24px;
+}
+
+.sectionTitle {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+}
+
+.fileList {
+}
+
+.fileRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border-card);
+  gap: 12px;
+}
+
+.fileName {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fileSize {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.note {
+  margin-top: 12px;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.uploadSection {
+  background: var(--upload-bg);
+  border-bottom-left-radius: var(--radius-card);
+  border-bottom-right-radius: var(--radius-card);
+  padding-bottom: 20px;
+}
+
+.dropzone {
+  margin: 20px 24px 0;
+  background: transparent;
+  border: 2px dashed var(--dropzone-border);
+  border-radius: 10px;
+  padding: 48px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.uploadIcon {
+  color: #9ca3af;
+  margin: 0 auto 12px;
+}
+
+.dropText {
+  display: inline;
+}
+
+.browse {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  color: var(--purple);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.fileInput {
+  display: none;
+}
+
+.selectedFiles {
+  margin: 16px 24px 8px;
+}
+
+.selectedRow {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border-card);
+  gap: 12px;
+}
+
+.selectedName {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.selectedSize {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.submitRow {
+  display: flex;
+  justify-content: flex-end;
+  padding: 0 24px;
+  margin-top: 12px;
+}
