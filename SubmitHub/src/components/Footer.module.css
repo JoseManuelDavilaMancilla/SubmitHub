@@ -1,0 +1,36 @@
+.footer {
+  background: var(--bg-section);
+  border-top: 1px solid var(--border-card);
+  padding: 48px var(--page-pad-x);
+}
+
+.inner {
+  max-width: var(--page-max);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 48px;
+}
+
+.col {
+  min-width: 0;
+}
+
+.heading {
+  margin-bottom: 16px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.body {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--text-body);
+  line-height: 1.55;
+}
+
+.link {
+  color: var(--purple);
+  text-decoration: underline;
+}
