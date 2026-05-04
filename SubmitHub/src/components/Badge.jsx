@@ -5,6 +5,10 @@ const STATUS = {
     label: 'Submitted',
     className: styles.submitted,
   },
+  graded: {
+    label: 'Graded',
+    className: styles.submitted,
+  },
   pending: {
     label: 'Pending',
     className: styles.pending,
