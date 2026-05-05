@@ -69,6 +69,10 @@
 }
 
 .fileRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
   padding: 10px 0;
   border-bottom: 1px solid var(--border-card);
 }
@@ -77,17 +81,24 @@
   font-size: 13px;
   font-weight: 600;
   color: var(--text-primary);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
-.gradeLine {
-  margin-top: 12px;
-  font-size: 13px;
+.fileSize {
+  font-size: 12px;
   font-weight: 400;
-  color: var(--text-body);
+  color: var(--text-muted);
+  flex-shrink: 0;
+  white-space: nowrap;
 }
 
-.gradeValue {
-  font-size: 14px;
-  font-weight: 700;
-  color: var(--purple);
+.note {
+  margin-top: 12px;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--text-muted);
+  font-style: italic;
 }
