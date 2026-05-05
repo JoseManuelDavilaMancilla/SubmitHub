@@ -9,9 +9,10 @@ import styles from './PastTab.module.css'
 function PastSubmissionCard({ item }) {
   const [expanded, setExpanded] = useState(false)
 
-  const files = Array.from({ length: item.fileCount }).map((_, idx) => {
-    return { id: idx + 1, name: `File ${idx + 1}` }
-  })
+  const files = [
+    { id: 1, name: 'preprocessing_pipeline.py', size: '3.8 KB' },
+    { id: 2, name: 'report_hw1.pdf', size: '1.2 MB' },
+  ]
 
   return (
     <div className={styles.card}>
@@ -46,15 +47,15 @@ function PastSubmissionCard({ item }) {
             {files.map((f) => (
               <div key={f.id} className={styles.fileRow}>
                 <div className={styles.fileName}>{f.name}</div>
+                <div className={styles.fileSize}>{f.size}</div>
               </div>
             ))}
           </div>
 
-          {item.grade ? (
-            <div className={styles.gradeLine}>
-              Grade: <span className={styles.gradeValue}>{item.grade}</span>
-            </div>
-          ) : null}
+          <div className={styles.note}>
+            Note: This is mock data. In a real app, files would be downloadable
+            or viewable.
+          </div>
         </div>
       ) : null}
     </div>
