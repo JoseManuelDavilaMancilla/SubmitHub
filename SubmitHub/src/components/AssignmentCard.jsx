@@ -112,7 +112,11 @@ function AssignmentCard({ assignment }) {
 
         <div className={styles.right}>
           <Badge status={assignment.status} />
-          <Button variant={isSubmitted ? 'outline' : 'primary'} onClick={toggleExpanded}>
+          <Button
+            className={styles.actionButton}
+            variant={isSubmitted ? 'outline' : 'primary'}
+            onClick={toggleExpanded}
+          >
             {actionLabel}
           </Button>
         </div>
