@@ -49,6 +49,11 @@
   flex-shrink: 0;
 }
 
+.actionButton {
+  min-width: 140px;
+  white-space: nowrap;
+}
+
 .submittedSection {
   padding: 20px 24px;
 }
