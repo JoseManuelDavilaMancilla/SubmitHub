@@ -14,11 +14,19 @@
   background: #ffffff;
   border: 1px solid var(--border-card);
   border-radius: var(--radius-card);
+  overflow: hidden;
+}
+
+.row {
   padding: 18px 24px;
   display: grid;
   grid-template-columns: 1fr auto auto auto;
   gap: 16px;
   align-items: center;
+}
+
+.rowBorder {
+  border-bottom: 1px solid var(--border-card);
 }
 
 .titleWrap {
@@ -43,4 +51,43 @@
   font-weight: 700;
   color: var(--purple);
   white-space: nowrap;
+}
+
+.details {
+  padding: 18px 24px;
+}
+
+.detailsTitle {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+}
+
+.fileList {
+  border-top: 1px solid var(--border-card);
+}
+
+.fileRow {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border-card);
+}
+
+.fileName {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.gradeLine {
+  margin-top: 12px;
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--text-body);
+}
+
+.gradeValue {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--purple);
 }
